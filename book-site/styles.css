@@ -1,0 +1,204 @@
+:root {
+  --ink: #1f2420;
+  --muted: #686f68;
+  --paper: #f6f3ea;
+  --surface: #fffdf7;
+  --line: #d8d2c3;
+  --forest: #264c3b;
+  --forest-soft: #dfe9e1;
+  --wine: #743d4c;
+  --gold: #b7883d;
+  --shadow: 0 18px 50px rgba(37, 44, 38, 0.09);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 90% 8%, rgba(183, 136, 61, 0.12), transparent 24rem),
+    var(--paper);
+  font-family: "Pretendard", "Noto Sans KR", system-ui, sans-serif;
+}
+
+button, a { font: inherit; }
+
+.hero {
+  background: var(--forest);
+  color: #fffdf7;
+  padding: 76px 24px 88px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: "책";
+  position: absolute;
+  right: max(4vw, 24px);
+  top: -46px;
+  font-family: Georgia, serif;
+  font-size: clamp(170px, 25vw, 360px);
+  color: rgba(255, 255, 255, 0.05);
+  line-height: 1;
+}
+
+.hero__inner, .page-shell, footer {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.eyebrow, .section-heading__kicker {
+  margin: 0 0 12px;
+  color: #d9bd86;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+h1 {
+  margin: 0;
+  font-family: Georgia, "Noto Serif KR", serif;
+  font-size: clamp(40px, 7vw, 76px);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+}
+
+.hero__copy {
+  max-width: 620px;
+  margin: 22px 0 0;
+  color: rgba(255, 253, 247, 0.76);
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.page-shell { padding-bottom: 80px; }
+
+.genre-nav {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: -34px;
+  position: relative;
+  z-index: 2;
+}
+
+.genre-button {
+  min-height: 92px;
+  padding: 18px 22px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  color: var(--ink);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: left;
+  transition: transform 160ms ease, background 160ms ease, color 160ms ease;
+}
+
+.genre-button:hover { transform: translateY(-3px); }
+.genre-button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.genre-button.is-active { color: #fffdf7; background: var(--wine); border-color: var(--wine); }
+
+.genre-button__number {
+  color: var(--gold);
+  font-family: Georgia, serif;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 70px 0 26px;
+  border-bottom: 1px solid var(--line);
+}
+
+.section-heading__kicker { color: var(--wine); }
+h2 { margin: 0; font-family: Georgia, "Noto Serif KR", serif; font-size: clamp(32px, 5vw, 54px); font-weight: 500; }
+#genre-description { max-width: 720px; margin: 12px 0 0; color: var(--muted); line-height: 1.7; }
+
+.result-count { display: flex; align-items: baseline; gap: 5px; color: var(--wine); }
+.result-count strong { font-family: Georgia, serif; font-size: 52px; font-weight: 500; }
+.result-count span { color: var(--muted); }
+
+.data-note {
+  margin: 18px 0 24px;
+  padding-left: 12px;
+  border-left: 3px solid var(--gold);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.book-list { display: grid; gap: 14px; }
+
+.book-card {
+  display: grid;
+  grid-template-columns: 72px minmax(220px, 1.4fr) minmax(250px, 1fr) minmax(210px, 0.9fr);
+  gap: 22px;
+  align-items: center;
+  padding: 24px;
+  background: rgba(255, 253, 247, 0.84);
+  border-bottom: 1px solid var(--line);
+}
+
+.book-rank { color: var(--wine); font-family: Georgia, serif; font-size: 34px; }
+.book-title { margin: 0 0 9px; font-family: Georgia, "Noto Serif KR", serif; font-size: 20px; line-height: 1.45; }
+.book-byline { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
+
+.metric-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 16px; }
+.metric { display: flex; justify-content: space-between; gap: 12px; padding-bottom: 7px; border-bottom: 1px dotted var(--line); font-size: 13px; }
+.metric span { color: var(--muted); }
+.metric strong { text-align: right; }
+
+.store-links { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.store-link {
+  display: inline-flex;
+  justify-content: center;
+  padding: 10px 12px;
+  border: 1px solid var(--forest);
+  border-radius: 2px;
+  color: var(--forest);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+.store-link:hover { color: #fffdf7; background: var(--forest); }
+.store-link:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+footer {
+  padding: 32px 0 56px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+footer p { margin: 3px 0; }
+
+@media (max-width: 900px) {
+  .book-card { grid-template-columns: 56px 1fr; }
+  .metric-grid, .store-links { grid-column: 2; }
+}
+
+@media (max-width: 620px) {
+  .hero { padding: 58px 20px 76px; }
+  .hero__inner, .page-shell, footer { width: min(100% - 28px, 1180px); }
+  .genre-nav { grid-template-columns: 1fr; margin-top: -26px; }
+  .genre-button { min-height: 62px; }
+  .section-heading { align-items: start; padding-top: 52px; }
+  .result-count strong { font-size: 40px; }
+  .book-card { grid-template-columns: 44px 1fr; gap: 14px; padding: 20px 10px; }
+  .book-rank { font-size: 26px; }
+  .metric-grid, .store-links { grid-column: 1 / -1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .genre-button { transition: none; }
+}

@@ -1,0 +1,384 @@
+{
+  "source": "YES24 국내도서 일간 베스트셀러",
+  "source_url": "https://www.yes24.com/product/category/daybestseller?categoryNumber=001&pageNumber=1&pageSize=24&type=day",
+  "crawled_at": "2026-08-19T15:29:36+09:00",
+  "count": 24,
+  "books": [
+    {
+      "rank": 1,
+      "title": "세네카, 오늘을 빼앗기고 있는 당신에게",
+      "authors": [
+        "루키우스 안나이우스 세네카",
+        "하와이 대저택"
+      ],
+      "publisher": "논픽션",
+      "publication_date": "2026년 07월",
+      "price_krw": 16200,
+      "sales_index": 483597,
+      "review_count": 105,
+      "review_score": 8.9,
+      "product_url": "https://www.yes24.com/product/goods/192474512",
+      "image_url": "https://image.yes24.com/goods/192474512/L"
+    },
+    {
+      "rank": 2,
+      "title": "차트 패턴 2nd Edition",
+      "authors": [
+        "토마스 N. 불코우스키",
+        "송미리"
+      ],
+      "publisher": "이레미디어",
+      "publication_date": "2026년 08월",
+      "price_krw": 25200,
+      "sales_index": 15774,
+      "review_count": 4,
+      "review_score": 10.0,
+      "product_url": "https://www.yes24.com/product/goods/194609599",
+      "image_url": "https://image.yes24.com/goods/194609599/L"
+    },
+    {
+      "rank": 3,
+      "title": "오디세이아",
+      "authors": [
+        "호메로스",
+        "페테르 파울 루벤스",
+        "박문재"
+      ],
+      "publisher": "현대지성",
+      "publication_date": "2025년 04월",
+      "price_krw": 24300,
+      "sales_index": 224808,
+      "review_count": 38,
+      "review_score": 9.7,
+      "product_url": "https://www.yes24.com/product/goods/145242086",
+      "image_url": "https://image.yes24.com/goods/145242086/L"
+    },
+    {
+      "rank": 4,
+      "title": "멜로우TV 5 : 멜당탕탕 빌런의 등장 (특별 한정판)",
+      "authors": [
+        "멜로우 TV",
+        "한바리",
+        "차차"
+      ],
+      "publisher": "학산키즈",
+      "publication_date": "2026년 08월",
+      "price_krw": 24120,
+      "sales_index": 9810,
+      "review_count": null,
+      "review_score": null,
+      "product_url": "https://www.yes24.com/product/goods/195214456",
+      "image_url": "https://image.yes24.com/goods/195214456/L"
+    },
+    {
+      "rank": 5,
+      "title": "인생을 바꾸는 투자학개론",
+      "authors": [
+        "한정수"
+      ],
+      "publisher": "토네이도",
+      "publication_date": "2026년 08월",
+      "price_krw": 21600,
+      "sales_index": 9240,
+      "review_count": 2,
+      "review_score": 10.0,
+      "product_url": "https://www.yes24.com/product/goods/195223734",
+      "image_url": "https://image.yes24.com/goods/195223734/L"
+    },
+    {
+      "rank": 6,
+      "title": "찌니주의보",
+      "authors": [
+        "정지아"
+      ],
+      "publisher": "창비",
+      "publication_date": "2026년 08월",
+      "price_krw": 15120,
+      "sales_index": 35334,
+      "review_count": 38,
+      "review_score": 9.9,
+      "product_url": "https://www.yes24.com/product/goods/195026262",
+      "image_url": "https://image.yes24.com/goods/195026262/L"
+    },
+    {
+      "rank": 7,
+      "title": "오디세이아",
+      "authors": [
+        "호메로스",
+        "니콜라 친퀘티",
+        "데시데리아 귀치아르디니",
+        "이승수"
+      ],
+      "publisher": "마음이음",
+      "publication_date": "2026년 08월",
+      "price_krw": 15120,
+      "sales_index": 80043,
+      "review_count": 20,
+      "review_score": 9.4,
+      "product_url": "https://www.yes24.com/product/goods/193352082",
+      "image_url": "https://image.yes24.com/goods/193352082/L"
+    },
+    {
+      "rank": 8,
+      "title": "모순",
+      "authors": [
+        "양귀자"
+      ],
+      "publisher": "쓰다",
+      "publication_date": "2013년 04월",
+      "price_krw": 11700,
+      "sales_index": 435846,
+      "review_count": 2159,
+      "review_score": 9.6,
+      "product_url": "https://www.yes24.com/product/goods/8759796",
+      "image_url": "https://image.yes24.com/goods/8759796/L"
+    },
+    {
+      "rank": 9,
+      "title": "싯다르타",
+      "authors": [
+        "헤르만 헤세",
+        "박병덕"
+      ],
+      "publisher": "민음사",
+      "publication_date": "2002년 01월",
+      "price_krw": 7200,
+      "sales_index": 354552,
+      "review_count": 840,
+      "review_score": 9.5,
+      "product_url": "https://www.yes24.com/product/goods/257435",
+      "image_url": "https://image.yes24.com/goods/257435/L"
+    },
+    {
+      "rank": 10,
+      "title": "니체의 초월자",
+      "authors": [
+        "프리드리히 니체",
+        "김철"
+      ],
+      "publisher": "히읏",
+      "publication_date": "2025년 10월",
+      "price_krw": 15210,
+      "sales_index": 402027,
+      "review_count": 164,
+      "review_score": 9.8,
+      "product_url": "https://www.yes24.com/product/goods/161401496",
+      "image_url": "https://image.yes24.com/goods/161401496/L"
+    },
+    {
+      "rank": 11,
+      "title": "모모세 아키라의 첫사랑 파탄 중 6 트리플특전판",
+      "authors": [
+        "하레카와 신타"
+      ],
+      "publisher": "서울미디어코믹스(서울문화사)",
+      "publication_date": "2026년 08월",
+      "price_krw": 6750,
+      "sales_index": 7410,
+      "review_count": null,
+      "review_score": null,
+      "product_url": "https://www.yes24.com/product/goods/195221643",
+      "image_url": "https://image.yes24.com/goods/195221643/L"
+    },
+    {
+      "rank": 12,
+      "title": "일리아스",
+      "authors": [
+        "호메로스",
+        "니콜라 친퀘티",
+        "데시데리아 귀치아르디니",
+        "이승수"
+      ],
+      "publisher": "마음이음",
+      "publication_date": "2026년 08월",
+      "price_krw": 15120,
+      "sales_index": 56025,
+      "review_count": 9,
+      "review_score": 9.8,
+      "product_url": "https://www.yes24.com/product/goods/193352062",
+      "image_url": "https://image.yes24.com/goods/193352062/L"
+    },
+    {
+      "rank": 13,
+      "title": "안녕, 피터팬",
+      "authors": [
+        "전경철"
+      ],
+      "publisher": "이야기장수",
+      "publication_date": "2026년 06월",
+      "price_krw": 19800,
+      "sales_index": 120474,
+      "review_count": 63,
+      "review_score": 9.8,
+      "product_url": "https://www.yes24.com/product/goods/192491734",
+      "image_url": "https://image.yes24.com/goods/192491734/L"
+    },
+    {
+      "rank": 14,
+      "title": "수족관",
+      "authors": [
+        "유래혁"
+      ],
+      "publisher": "포스터샵",
+      "publication_date": "2023년 12월",
+      "price_krw": 15930,
+      "sales_index": 180516,
+      "review_count": 76,
+      "review_score": 9.2,
+      "product_url": "https://www.yes24.com/product/goods/124235834",
+      "image_url": "https://image.yes24.com/goods/124235834/L"
+    },
+    {
+      "rank": 15,
+      "title": "ETS 토익 정기시험 기출문제집 1000 Vol. 5 RC",
+      "authors": [
+        "ETS"
+      ],
+      "publisher": "YBM(와이비엠)",
+      "publication_date": "2025년 12월",
+      "price_krw": 19800,
+      "sales_index": 356898,
+      "review_count": 136,
+      "review_score": 9.8,
+      "product_url": "https://www.yes24.com/product/goods/168776448",
+      "image_url": "https://image.yes24.com/goods/168776448/L"
+    },
+    {
+      "rank": 16,
+      "title": "2026 큰별쌤 최태성의 별별한국사 한국사능력검정시험 심화(1,2,3급) 상",
+      "authors": [
+        "최태성"
+      ],
+      "publisher": "이투스북",
+      "publication_date": "2025년 12월",
+      "price_krw": 17100,
+      "sales_index": 520632,
+      "review_count": 128,
+      "review_score": 9.9,
+      "product_url": "https://www.yes24.com/product/goods/167466420",
+      "image_url": "https://image.yes24.com/goods/167466420/L"
+    },
+    {
+      "rank": 17,
+      "title": "오뒷세이아",
+      "authors": [
+        "호메로스",
+        "김헌"
+      ],
+      "publisher": "을유문화사",
+      "publication_date": "2026년 08월",
+      "price_krw": 22500,
+      "sales_index": 99036,
+      "review_count": 11,
+      "review_score": 9.8,
+      "product_url": "https://www.yes24.com/product/goods/194511329",
+      "image_url": "https://image.yes24.com/goods/194511329/L"
+    },
+    {
+      "rank": 18,
+      "title": "비실비실 선생님 16",
+      "authors": [
+        "후쿠치 카미오"
+      ],
+      "publisher": "대원",
+      "publication_date": "2026년 08월",
+      "price_krw": 5850,
+      "sales_index": 5970,
+      "review_count": null,
+      "review_score": null,
+      "product_url": "https://www.yes24.com/product/goods/195215662",
+      "image_url": "https://image.yes24.com/goods/195215662/L"
+    },
+    {
+      "rank": 19,
+      "title": "그랬다고 적었다",
+      "authors": [
+        "김애란"
+      ],
+      "publisher": "문학동네",
+      "publication_date": "2026년 08월",
+      "price_krw": 15300,
+      "sales_index": 56403,
+      "review_count": 1,
+      "review_score": 10.0,
+      "product_url": "https://www.yes24.com/product/goods/195042981",
+      "image_url": "https://image.yes24.com/goods/195042981/L"
+    },
+    {
+      "rank": 20,
+      "title": "2027 유휘운 행정법총론 요약노트+기출문제 (요.플.)",
+      "authors": [
+        "유휘운"
+      ],
+      "publisher": "모두공북스",
+      "publication_date": "2026년 07월",
+      "price_krw": 33300,
+      "sales_index": 182658,
+      "review_count": 64,
+      "review_score": 10.0,
+      "product_url": "https://www.yes24.com/product/goods/193701241",
+      "image_url": "https://image.yes24.com/goods/193701241/L"
+    },
+    {
+      "rank": 21,
+      "title": "ETS 토익 정기시험 기출문제집 1000 Vol. 5 LC",
+      "authors": [
+        "ETS"
+      ],
+      "publisher": "YBM(와이비엠)",
+      "publication_date": "2025년 12월",
+      "price_krw": 19800,
+      "sales_index": 333066,
+      "review_count": 120,
+      "review_score": 9.9,
+      "product_url": "https://www.yes24.com/product/goods/168776455",
+      "image_url": "https://image.yes24.com/goods/168776455/L"
+    },
+    {
+      "rank": 22,
+      "title": "투명한 나선",
+      "authors": [
+        "히가시노 게이고",
+        "김선영"
+      ],
+      "publisher": "북다",
+      "publication_date": "2026년 07월",
+      "price_krw": 19800,
+      "sales_index": 208668,
+      "review_count": 84,
+      "review_score": 9.8,
+      "product_url": "https://www.yes24.com/product/goods/193807963",
+      "image_url": "https://image.yes24.com/goods/193807963/L"
+    },
+    {
+      "rank": 23,
+      "title": "2026 큰별쌤 최태성의 별별한국사 한국사능력검정시험 심화(1,2,3급) 하",
+      "authors": [
+        "최태성"
+      ],
+      "publisher": "이투스북",
+      "publication_date": "2025년 12월",
+      "price_krw": 16650,
+      "sales_index": 480273,
+      "review_count": 94,
+      "review_score": 9.9,
+      "product_url": "https://www.yes24.com/product/goods/167466432",
+      "image_url": "https://image.yes24.com/goods/167466432/L"
+    },
+    {
+      "rank": 24,
+      "title": "공부가 결국 너를 지켜줄 거야",
+      "authors": [
+        "임민찬"
+      ],
+      "publisher": "퍼스트펭귄",
+      "publication_date": "2026년 07월",
+      "price_krw": 17820,
+      "sales_index": 122472,
+      "review_count": 78,
+      "review_score": 9.9,
+      "product_url": "https://www.yes24.com/product/goods/192978800",
+      "image_url": "https://image.yes24.com/goods/192978800/L"
+    }
+  ]
+}

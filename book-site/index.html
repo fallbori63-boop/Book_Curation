@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="YES24와 알라딘 공통 인기 도서 장르별 비교">
+  <title>공통 인기 도서 큐레이션</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__inner">
+      <p class="eyebrow">YES24 × ALADIN</p>
+      <h1>두 서점이 함께 고른 책</h1>
+      <p class="hero__copy">판매 순위와 독자 평점을 함께 살펴보는 장르별 공통 인기 도서입니다.</p>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <nav class="genre-nav" aria-label="도서 장르 선택">
+      <button class="genre-button is-active" type="button" data-genre="general" aria-pressed="true">
+        <span class="genre-button__number">01</span>
+        <span>종합도서</span>
+      </button>
+      <button class="genre-button" type="button" data-genre="poetry" aria-pressed="false">
+        <span class="genre-button__number">02</span>
+        <span>시</span>
+      </button>
+      <button class="genre-button" type="button" data-genre="adultPicture" aria-pressed="false">
+        <span class="genre-button__number">03</span>
+        <span>어른그림책</span>
+      </button>
+    </nav>
+
+    <section class="section-heading" aria-live="polite">
+      <div>
+        <p class="section-heading__kicker">COMMON PICKS</p>
+        <h2 id="genre-title">종합도서</h2>
+        <p id="genre-description"></p>
+      </div>
+      <div class="result-count"><strong id="book-count">0</strong><span>권</span></div>
+    </section>
+
+    <p class="data-note" id="data-note"></p>
+
+    <div class="book-list" id="book-list"></div>
+  </main>
+
+  <footer>
+    <p>순위는 두 플랫폼 순위의 평균이 낮은 순이며, 동점은 평균 후기 평점이 높은 순입니다.</p>
+    <p id="updated-at"></p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

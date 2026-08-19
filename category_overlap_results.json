@@ -1,0 +1,630 @@
+{
+  "crawled_at": "2026-08-19T22:56:55+09:00",
+  "method": "두 사이트 분야별 베스트셀러 상위 200권에서 정규화 제목과 출판사가 같은 판본을 매칭하고 평균 순위로 정렬",
+  "categories": {
+    "시": {
+      "yes24_source_url": "https://www.yes24.com/product/category/bestseller?categoryNumber=001001046014003",
+      "aladin_source_url": "https://www.aladin.co.kr/shop/common/wbest.aspx?BestType=Bestseller&BranchType=1&CID=50940",
+      "yes24_scanned": 200,
+      "aladin_scanned": 200,
+      "count": 10,
+      "books": [
+        {
+          "title": "꽃을 보듯 너를 본다",
+          "yes24": {
+            "rank": 1,
+            "title": "꽃을 보듯 너를 본다",
+            "authors": [
+              "나태주"
+            ],
+            "publisher": "지혜",
+            "publication_date": "2015년 06월",
+            "sales_index": 89469,
+            "rating": 9.5,
+            "review_count": 953,
+            "product_url": "https://www.yes24.com/product/goods/24259730"
+          },
+          "aladin": {
+            "rank": 9,
+            "title": "꽃을 보듯 너를 본다",
+            "authors": "나태주 (지은이)",
+            "publisher": "지혜",
+            "publication_month": "2015-06",
+            "sales_point": 71579,
+            "rating": 8.9,
+            "review_count": 102,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=62163905"
+          },
+          "average_rank": 5.0,
+          "average_rating": 9.2,
+          "combined_rank": 1
+        },
+        {
+          "title": "물빛인쇄소",
+          "yes24": {
+            "rank": 8,
+            "title": "물빛인쇄소",
+            "authors": [
+              "함민복"
+            ],
+            "publisher": "창비",
+            "publication_date": "2026년 07월",
+            "sales_index": 6564,
+            "rating": null,
+            "review_count": null,
+            "product_url": "https://www.yes24.com/product/goods/194344031"
+          },
+          "aladin": {
+            "rank": 3,
+            "title": "물빛인쇄소",
+            "authors": "함민복 (지은이)",
+            "publisher": "창비",
+            "publication_month": "2026-07",
+            "sales_point": 9290,
+            "rating": 10.0,
+            "review_count": 2,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=399047729"
+          },
+          "average_rank": 5.5,
+          "average_rating": 10.0,
+          "combined_rank": 2
+        },
+        {
+          "title": "필사, 어른이 되는 시간",
+          "yes24": {
+            "rank": 3,
+            "title": "필사, 어른이 되는 시간",
+            "authors": [
+              "나태주",
+              "보담"
+            ],
+            "publisher": "북로그컴퍼니",
+            "publication_date": "2025년 07월",
+            "sales_index": 90468,
+            "rating": 9.9,
+            "review_count": 160,
+            "product_url": "https://www.yes24.com/product/goods/148702080"
+          },
+          "aladin": {
+            "rank": 10,
+            "title": "필사, 어른이 되는 시간",
+            "authors": "나태주 (지은이), 보담 (삽화)",
+            "publisher": "북로그컴퍼니",
+            "publication_month": "2025-07",
+            "sales_point": 19915,
+            "rating": 10.0,
+            "review_count": 84,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=367487178"
+          },
+          "average_rank": 6.5,
+          "average_rating": 9.95,
+          "combined_rank": 3
+        },
+        {
+          "title": "단 한 줄만 내 마음에 새긴다고 해도",
+          "yes24": {
+            "rank": 4,
+            "title": "단 한 줄만 내 마음에 새긴다고 해도",
+            "authors": [
+              "나민애"
+            ],
+            "publisher": "포레스트북스",
+            "publication_date": "2025년 06월",
+            "sales_index": 163623,
+            "rating": 9.8,
+            "review_count": 162,
+            "product_url": "https://www.yes24.com/product/goods/147178677"
+          },
+          "aladin": {
+            "rank": 16,
+            "title": "단 한 줄만 내 마음에 새긴다고 해도",
+            "authors": "나민애 (지은이)",
+            "publisher": "포레스트북스",
+            "publication_month": "2025-06",
+            "sales_point": 43736,
+            "rating": 9.9,
+            "review_count": 58,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=365272060"
+          },
+          "average_rank": 10.0,
+          "average_rating": 9.850000000000001,
+          "combined_rank": 4
+        },
+        {
+          "title": "어깨에 머리를 기대던 시절",
+          "yes24": {
+            "rank": 22,
+            "title": "어깨에 머리를 기대던 시절",
+            "authors": [
+              "고명재"
+            ],
+            "publisher": "난다",
+            "publication_date": "2026년 06월",
+            "sales_index": 6939,
+            "rating": 10.0,
+            "review_count": 4,
+            "product_url": "https://www.yes24.com/product/goods/191694860"
+          },
+          "aladin": {
+            "rank": 7,
+            "title": "어깨에 머리를 기대던 시절",
+            "authors": "고명재 (지은이)",
+            "publisher": "난다",
+            "publication_month": "2026-06",
+            "sales_point": 15795,
+            "rating": 10.0,
+            "review_count": 6,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=395437265"
+          },
+          "average_rank": 14.5,
+          "average_rating": 10.0,
+          "combined_rank": 5
+        },
+        {
+          "title": "지금 알고 있는 걸 그때도 알았더라면",
+          "yes24": {
+            "rank": 9,
+            "title": "지금 알고 있는 걸 그때도 알았더라면",
+            "authors": [
+              "류시화"
+            ],
+            "publisher": "열림원",
+            "publication_date": "2014년 12월",
+            "sales_index": 20433,
+            "rating": 9.7,
+            "review_count": 574,
+            "product_url": "https://www.yes24.com/product/goods/15816722"
+          },
+          "aladin": {
+            "rank": 20,
+            "title": "지금 알고 있는 걸 그때도 알았더라면",
+            "authors": "류시화 (엮은이)",
+            "publisher": "열림원",
+            "publication_month": "2014-12",
+            "sales_point": 29051,
+            "rating": 8.9,
+            "review_count": 124,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=137447"
+          },
+          "average_rank": 14.5,
+          "average_rating": 9.3,
+          "combined_rank": 6
+        },
+        {
+          "title": "나는 오래된 거리처럼 너를 사랑하고",
+          "yes24": {
+            "rank": 10,
+            "title": "나는 오래된 거리처럼 너를 사랑하고",
+            "authors": [
+              "진은영"
+            ],
+            "publisher": "문학과지성사",
+            "publication_date": "2022년 08월",
+            "sales_index": 26589,
+            "rating": 9.7,
+            "review_count": 224,
+            "product_url": "https://www.yes24.com/product/goods/112220926"
+          },
+          "aladin": {
+            "rank": 22,
+            "title": "나는 오래된 거리처럼 너를 사랑하고",
+            "authors": "진은영 (지은이)",
+            "publisher": "문학과지성사",
+            "publication_month": "2022-08",
+            "sales_point": 21360,
+            "rating": 9.3,
+            "review_count": 34,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=300364309"
+          },
+          "average_rank": 16.0,
+          "average_rating": 9.5,
+          "combined_rank": 7
+        },
+        {
+          "title": "반려 별자리",
+          "yes24": {
+            "rank": 21,
+            "title": "반려 별자리",
+            "authors": [
+              "정끝별"
+            ],
+            "publisher": "문학동네",
+            "publication_date": "2026년 07월",
+            "sales_index": 2673,
+            "rating": null,
+            "review_count": null,
+            "product_url": "https://www.yes24.com/product/goods/194511293"
+          },
+          "aladin": {
+            "rank": 13,
+            "title": "반려 별자리",
+            "authors": "정끝별 (지은이)",
+            "publisher": "문학동네",
+            "publication_month": "2026-07",
+            "sales_point": 5210,
+            "rating": null,
+            "review_count": null,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=399414328"
+          },
+          "average_rank": 17.0,
+          "average_rating": null,
+          "combined_rank": 8
+        },
+        {
+          "title": "캔버스에 유채",
+          "yes24": {
+            "rank": 30,
+            "title": "캔버스에 유채",
+            "authors": [
+              "이기리"
+            ],
+            "publisher": "문학동네",
+            "publication_date": "2026년 08월",
+            "sales_index": 1056,
+            "rating": null,
+            "review_count": null,
+            "product_url": "https://www.yes24.com/product/goods/195073959"
+          },
+          "aladin": {
+            "rank": 5,
+            "title": "캔버스에 유채",
+            "authors": "이기리 (지은이)",
+            "publisher": "문학동네",
+            "publication_month": "2026-08",
+            "sales_point": 2190,
+            "rating": null,
+            "review_count": null,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=400207818"
+          },
+          "average_rank": 17.5,
+          "average_rating": null,
+          "combined_rank": 9
+        },
+        {
+          "title": "러브 온 더 락",
+          "yes24": {
+            "rank": 17,
+            "title": "러브 온 더 락",
+            "authors": [
+              "고선경"
+            ],
+            "publisher": "창비",
+            "publication_date": "2026년 04월",
+            "sales_index": 9390,
+            "rating": 9.0,
+            "review_count": 24,
+            "product_url": "https://www.yes24.com/product/goods/186640434"
+          },
+          "aladin": {
+            "rank": 19,
+            "title": "러브 온 더 락",
+            "authors": "고선경 (지은이)",
+            "publisher": "창비",
+            "publication_month": "2026-04",
+            "sales_point": 13471,
+            "rating": 8.8,
+            "review_count": 20,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=390661137"
+          },
+          "average_rank": 18.0,
+          "average_rating": 8.9,
+          "combined_rank": 10
+        }
+      ]
+    },
+    "어른그림책": {
+      "yes24_source_url": "https://www.yes24.com/product/category/bestseller?categoryNumber=001001027024",
+      "aladin_source_url": "https://www.aladin.co.kr/shop/common/wbest.aspx?BestType=Bestseller&BranchType=1&CID=73222",
+      "yes24_scanned": 200,
+      "aladin_scanned": 200,
+      "count": 10,
+      "books": [
+        {
+          "title": "100만 번 산 고양이",
+          "yes24": {
+            "rank": 3,
+            "title": "100만 번 산 고양이",
+            "authors": [
+              "사노 요코"
+            ],
+            "publisher": "비룡소",
+            "publication_date": "2002년 10월",
+            "sales_index": 11838,
+            "rating": 9.4,
+            "review_count": 124,
+            "product_url": "https://www.yes24.com/product/goods/310786"
+          },
+          "aladin": {
+            "rank": 4,
+            "title": "100만 번 산 고양이",
+            "authors": "사노 요코 (지은이), 김난주 (옮긴이)",
+            "publisher": "비룡소",
+            "publication_month": "2002-10",
+            "sales_point": 23292,
+            "rating": 9.3,
+            "review_count": 132,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=383699"
+          },
+          "average_rank": 3.5,
+          "average_rating": 9.350000000000001,
+          "combined_rank": 1
+        },
+        {
+          "title": "꽃에 미친 김 군",
+          "yes24": {
+            "rank": 15,
+            "title": "꽃에 미친 김 군",
+            "authors": [
+              "김동성"
+            ],
+            "publisher": "보림",
+            "publication_date": "2025년 01월",
+            "sales_index": 8892,
+            "rating": 9.9,
+            "review_count": 48,
+            "product_url": "https://www.yes24.com/product/goods/140202390"
+          },
+          "aladin": {
+            "rank": 10,
+            "title": "꽃에 미친 김 군",
+            "authors": "김동성 (지은이)",
+            "publisher": "보림",
+            "publication_month": "2025-01",
+            "sales_point": 13788,
+            "rating": 9.6,
+            "review_count": 19,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=356445986"
+          },
+          "average_rank": 12.5,
+          "average_rating": 9.75,
+          "combined_rank": 2
+        },
+        {
+          "title": "누구나 비밀은 있다",
+          "yes24": {
+            "rank": 12,
+            "title": "누구나 비밀은 있다",
+            "authors": [
+              "고혜진"
+            ],
+            "publisher": "달그림",
+            "publication_date": "2025년 07월",
+            "sales_index": 3000,
+            "rating": 10.0,
+            "review_count": 10,
+            "product_url": "https://www.yes24.com/product/goods/148408900"
+          },
+          "aladin": {
+            "rank": 22,
+            "title": "누구나 비밀은 있다",
+            "authors": "고혜진 (지은이)",
+            "publisher": "달그림",
+            "publication_month": "2025-07",
+            "sales_point": 1598,
+            "rating": 10.0,
+            "review_count": 7,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=367096624"
+          },
+          "average_rank": 17.0,
+          "average_rating": 10.0,
+          "combined_rank": 3
+        },
+        {
+          "title": "틈만 나면",
+          "yes24": {
+            "rank": 20,
+            "title": "틈만 나면",
+            "authors": [
+              "이순옥"
+            ],
+            "publisher": "길벗어린이",
+            "publication_date": "2023년 04월",
+            "sales_index": 5433,
+            "rating": 9.8,
+            "review_count": 61,
+            "product_url": "https://www.yes24.com/product/goods/118469379"
+          },
+          "aladin": {
+            "rank": 16,
+            "title": "틈만 나면",
+            "authors": "이순옥 (지은이)",
+            "publisher": "길벗어린이",
+            "publication_month": "2023-04",
+            "sales_point": 5629,
+            "rating": 9.8,
+            "review_count": 28,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=315175500"
+          },
+          "average_rank": 18.0,
+          "average_rating": 9.8,
+          "combined_rank": 4
+        },
+        {
+          "title": "고양이들의 천국",
+          "yes24": {
+            "rank": 38,
+            "title": "고양이들의 천국",
+            "authors": [
+              "에밀 졸라",
+              "티모테 르 베엘",
+              "윤진"
+            ],
+            "publisher": "웅진주니어",
+            "publication_date": "2026년 07월",
+            "sales_index": 264,
+            "rating": 10.0,
+            "review_count": 32,
+            "product_url": "https://www.yes24.com/product/goods/193989222"
+          },
+          "aladin": {
+            "rank": 3,
+            "title": "고양이들의 천국",
+            "authors": "에밀 졸라 (지은이), 티모테 르 베엘 (그림), 윤진 (옮긴이)",
+            "publisher": "웅진주니어",
+            "publication_month": "2026-07",
+            "sales_point": 2060,
+            "rating": 10.0,
+            "review_count": 23,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=398438470"
+          },
+          "average_rank": 20.5,
+          "average_rating": 10.0,
+          "combined_rank": 5
+        },
+        {
+          "title": "열두 달의 정원",
+          "yes24": {
+            "rank": 24,
+            "title": "열두 달의 정원",
+            "authors": [
+              "백지혜"
+            ],
+            "publisher": "창비",
+            "publication_date": "2026년 04월",
+            "sales_index": 1554,
+            "rating": 10.0,
+            "review_count": 16,
+            "product_url": "https://www.yes24.com/product/goods/188129823"
+          },
+          "aladin": {
+            "rank": 18,
+            "title": "열두 달의 정원",
+            "authors": "백지혜 (지은이)",
+            "publisher": "창비",
+            "publication_month": "2026-04",
+            "sales_point": 4340,
+            "rating": 10.0,
+            "review_count": 15,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=391447394"
+          },
+          "average_rank": 21.0,
+          "average_rating": 10.0,
+          "combined_rank": 6
+        },
+        {
+          "title": "별의 아이",
+          "yes24": {
+            "rank": 40,
+            "title": "별의 아이",
+            "authors": [
+              "클레어 A. 니볼라",
+              "이상희"
+            ],
+            "publisher": "대교",
+            "publication_date": "2026년 07월",
+            "sales_index": 792,
+            "rating": 10.0,
+            "review_count": 19,
+            "product_url": "https://www.yes24.com/product/goods/193591916"
+          },
+          "aladin": {
+            "rank": 6,
+            "title": "별의 아이",
+            "authors": "클레어 A. 니볼라 (지은이), 이상희 (옮긴이)",
+            "publisher": "대교",
+            "publication_month": "2026-07",
+            "sales_point": 7115,
+            "rating": 9.9,
+            "review_count": 27,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=396147425"
+          },
+          "average_rank": 23.0,
+          "average_rating": 9.95,
+          "combined_rank": 7
+        },
+        {
+          "title": "당신의 마음에 이름을 붙인다면",
+          "yes24": {
+            "rank": 29,
+            "title": "당신의 마음에 이름을 붙인다면",
+            "authors": [
+              "마리야 이바시키나",
+              "김지은"
+            ],
+            "publisher": "책읽는곰",
+            "publication_date": "2022년 06월",
+            "sales_index": 5310,
+            "rating": 9.6,
+            "review_count": 72,
+            "product_url": "https://www.yes24.com/product/goods/110007345"
+          },
+          "aladin": {
+            "rank": 17,
+            "title": "당신의 마음에 이름을 붙인다면",
+            "authors": "마리야 이바시키나 (지은이), 김지은 (옮긴이)",
+            "publisher": "책읽는곰",
+            "publication_month": "2022-06",
+            "sales_point": 8753,
+            "rating": 9.7,
+            "review_count": 30,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=296113941"
+          },
+          "average_rank": 23.0,
+          "average_rating": 9.649999999999999,
+          "combined_rank": 8
+        },
+        {
+          "title": "코시롱 해녀 밥상",
+          "yes24": {
+            "rank": 43,
+            "title": "코시롱 해녀 밥상",
+            "authors": [
+              "소윤경"
+            ],
+            "publisher": "웅진주니어",
+            "publication_date": "2026년 05월",
+            "sales_index": 1212,
+            "rating": 10.0,
+            "review_count": 22,
+            "product_url": "https://www.yes24.com/product/goods/190213196"
+          },
+          "aladin": {
+            "rank": 7,
+            "title": "코시롱 해녀 밥상",
+            "authors": "소윤경 (지은이)",
+            "publisher": "웅진주니어",
+            "publication_month": "2026-05",
+            "sales_point": 6510,
+            "rating": 10.0,
+            "review_count": 21,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=394017164"
+          },
+          "average_rank": 25.0,
+          "average_rating": 10.0,
+          "combined_rank": 9
+        },
+        {
+          "title": "세상에서 가장 멋진 새",
+          "yes24": {
+            "rank": 42,
+            "title": "세상에서 가장 멋진 새",
+            "authors": [
+              "김복희",
+              "이명애"
+            ],
+            "publisher": "사계절",
+            "publication_date": "2026년 06월",
+            "sales_index": 798,
+            "rating": 10.0,
+            "review_count": 51,
+            "product_url": "https://www.yes24.com/product/goods/192298833"
+          },
+          "aladin": {
+            "rank": 19,
+            "title": "세상에서 가장 멋진 새",
+            "authors": "김복희 (지은이), 이명애 (그림)",
+            "publisher": "사계절",
+            "publication_month": "2026-06",
+            "sales_point": 2890,
+            "rating": 10.0,
+            "review_count": 34,
+            "product_url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=396173568"
+          },
+          "average_rank": 30.5,
+          "average_rating": 10.0,
+          "combined_rank": 10
+        }
+      ]
+    }
+  }
+}
